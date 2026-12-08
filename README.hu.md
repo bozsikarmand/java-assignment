@@ -47,7 +47,7 @@ KoPapirOllo/
 Nyissa meg a `KoPapirOllo` mappát IntelliJ IDEA-ban, vagy fordítsa parancssorból:
 
 ```sh
-cd KoPapirOllo/*_BA_KPO
+cd KoPapirOllo/KPO
 javac -d out/cli src/com/kpo/*.java src/com/kopapirhibakezeles/*.java
 java -cp out/cli com.kpo.Main
 ```
